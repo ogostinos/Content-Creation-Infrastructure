@@ -15,8 +15,7 @@
 #    photo.jpg / voice.wav / voice.srt
 
 # ٢) شغّل قالب الريل
-bash ~/Content-Creation-Infrastructure/Reels/reel.sh \
-  --bg "photo.jpg" --audio "voice.wav" --subs "voice.srt" --out reel.mp4
+bash ~/Content-Creation-Infrastructure/Reels/reel.sh --bg "photo.jpg" --audio "voice.wav" --subs "voice.srt" --out reel.mp4
 
 # ٣) افتح reel.mp4 وشوفه بعينك قبل النشر
 ```
