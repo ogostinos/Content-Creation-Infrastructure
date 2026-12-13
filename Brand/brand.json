@@ -1,0 +1,55 @@
+{
+  "_ملاحظة": "ده الملف الوحيد اللي بيتعدل لما الهوية تتغير. كل السكريبتات بتقرأ منه.",
+  "name_ar": "بي جوري",
+  "name_en": "BEGOREY",
+  "tagline": "بي جوري… بيتي وجمهوري",
+  "url": "https://begorey.com",
+  "colors": {
+    "orange": "#F76903",
+    "blue": "#0F4BFF",
+    "pink": "#F600A3",
+    "lemon": "#CAFD02",
+    "cream": "#FFF6E9",
+    "navy": "#101B4B"
+  },
+  "colors_note": "الكريمي والكحلي قيم مقترحة مننا (البرتقالي والأزرق والبينك والليموني هي الألوان الرسمية). لو عايز درجة تانية، غيّرها هنا وبس.",
+  "fonts": {
+    "arabic": "Noto Sans Arabic",
+    "arabic_bold": "Noto Sans Arabic",
+    "latin": "Noto Sans"
+  },
+  "sizes": {
+    "reel": [
+      1080,
+      1920
+    ],
+    "ad": [
+      1080,
+      1350
+    ],
+    "square": [
+      1080,
+      1080
+    ],
+    "wide": [
+      1920,
+      1080
+    ]
+  },
+  "layout": {
+    "bar_height": 132,
+    "margin": 72,
+    "subtitle_font_size": 60,
+    "subtitle_margin_v": 220,
+    "subtitle_outline": 3
+  },
+  "logo": "Brand/logo.png",
+  "banned_phrases": [
+    "من ٣ إلى ١٨ سنة",
+    "من 3 إلى 18 سنة",
+    "من ٣ لـ١٨",
+    "من 3 لـ18"
+  ],
+  "tagline_render": "بي جوري... بيتي وجمهوري",
+  "tagline_note": "السطر الرسمي زي ما هو في tagline. في الرسم على الفيديو بنستخدم tagline_render لأن الخط العربي مابيدعمش علامة «…» وبتطلع مربعات. لو ركّبنا خط بيدعمها، نرجّع tagline زي ما هو."
+}
