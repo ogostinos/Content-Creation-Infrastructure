@@ -20,7 +20,8 @@ case "$SHAPE" in
   *) echo "المقاس لازم يكون square أو story أو wide"; exit 1 ;;
 esac
 
-REPO="$(cd "$(dirname "$0")/.." && pwd)"
+# مسار مجلد المستودع على جهازك — غيّره لو حطيته في مكان تاني
+REPO="$HOME/Content-Creation-Infrastructure"
 
 echo "١/٢ إزالة الخلفية..."
 bash "$REPO/Visuals/01-remove-background.sh" "$INPUT" cutout.png
