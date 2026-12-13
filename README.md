@@ -35,12 +35,12 @@ pip install openai-whisper moviepy rembg
 
 > `faster-whisper` نسخة أسرع من Whisper. لو الأوامر بطيئة عندك، نزّلها كمان: `pip install faster-whisper`.
 
-**٢) نختار القالب المناسب** من مجلد `Templates` وننسخه في مجلد الشغل بتاع المشروع.
+**٢) نجهّز ملفات المشروع** في مجلد بره المستودع (نص السكريبت + الصور)، ونعدّل المتغيرات اللي في أول القالب.
 
-**٣) نعدّل المتغيرات اللي في أول الملف** (اسم الملف، النص، اسم المشروع) ونشغّل:
+**٣) نشغّل القالب** من مكان المستودع:
 
 ```bash
-bash Templates/video-from-script.sh
+bash ~/Content-Creation-Infrastructure/Templates/video-from-script.sh
 ```
 
 ---
