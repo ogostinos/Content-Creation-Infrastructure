@@ -11,17 +11,16 @@
 ## طريقة الاستخدام
 
 ```bash
-# ١) نعمل مجلد للمشروع
-mkdir -p projects/my-video && cd projects/my-video
+# ١) نعمل مجلد للمشروع (بره المستودع)
+mkdir -p ~/projects/my-video && cd ~/projects/my-video
 
-# ٢) ننقل القالب
-cp ../../Templates/video-from-script.sh .
+# ٢) نجهّز المدخلات: ملف النص + مجلد صور
+#    script.txt / images/ / voices/ar.onnx
 
-# ٣) نعدّل المتغيرات في أول الملف (أسماء الملفات بس)
-nano video-from-script.sh
-
-# ٤) نشغّل
-bash video-from-script.sh
+# ٣) نشغّل القالب من مكان المستودع
+bash ~/Content-Creation-Infrastructure/Templates/video-from-script.sh
 ```
+
+> في أول الملف فيه سطر `REPO=...` — ده مسار مجلد المستودع على جهازك. لو حطيت المستودع في مكان تاني، غيّر السطر ده بس.
 
 > القوالب بتفترض إن الأدوات منصّبة (شوف [README الرئيسي](../README.md) خطوة التنصيب). لو أداة ناقصة، القالب هيقف ويقولك اسمها بدل ما يكمّل غلط.
