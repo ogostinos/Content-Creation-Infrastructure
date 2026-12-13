@@ -12,7 +12,8 @@ VOICE_MODEL="voices/ar.onnx"    # ملف الصوت (موديل Piper)
 OUTPUT="final.mp4"              # اسم الفيديو النهائي
 # =====================
 
-REPO="$(cd "$(dirname "$0")/.." && pwd)"
+# مسار مجلد المستودع على جهازك — غيّره لو حطيته في مكان تاني
+REPO="$HOME/Content-Creation-Infrastructure"
 
 echo "١/٥ تعليق صوتي..."
 bash "$REPO/Audio/03-tts.sh" "$SCRIPT_FILE" "$VOICE_MODEL" voice_raw.wav
