@@ -9,7 +9,8 @@ SCRIPT_FILE="script.txt"
 VOICE_MODEL="voices/ar.onnx"
 OUTPUT="voice_final.wav"
 
-REPO="$(cd "$(dirname "$0")/.." && pwd)"
+# مسار مجلد المستودع على جهازك — غيّره لو حطيته في مكان تاني
+REPO="$HOME/Content-Creation-Infrastructure"
 
 echo "١/٢ تعليق صوتي..."
 bash "$REPO/Audio/03-tts.sh" "$SCRIPT_FILE" "$VOICE_MODEL" voice_raw.wav
