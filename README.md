@@ -30,8 +30,10 @@
 وبعدين من داخل مجلد المشروع ننزّل مكتبات بايثون:
 
 ```bash
-pip install faster-whisper moviepy rembg
+pip install openai-whisper moviepy rembg
 ```
+
+> `faster-whisper` نسخة أسرع من Whisper. لو الأوامر بطيئة عندك، نزّلها كمان: `pip install faster-whisper`.
 
 **٢) نختار القالب المناسب** من مجلد `Templates` وننسخه في مجلد الشغل بتاع المشروع.
 
