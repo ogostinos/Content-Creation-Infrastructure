@@ -31,13 +31,17 @@ b = json.load(open(sys.argv[1], encoding="utf-8"))
 c, l, s = b["colors"], b["layout"], b["sizes"]["reel"]
 print(f'ORANGE="{c["orange"]}"')
 print(f'BAR_H="{l["bar_height"]}"')
-print(f'LOGO="{b["logo"]}"')
+lg = b.get("logos", {})
+print(f'LOGO_W="{lg.get("mark_white", b["logo"])}"')
+print(f'LOGO_O="{lg.get("mark_orange", b["logo"])}"')
 print(f'W="{s[0]}"')
 print(f'H="{s[1]}"')
 PY
 )"
 
-LOGO_PATH="$REPO/$LOGO"
+# على الشريط البرتقالي بنستخدم المارك الأبيض، ولو مش موجود البرتقالي
+LOGO_PATH="$REPO/$LOGO_W"
+[ -f "$LOGO_PATH" ] || LOGO_PATH="$REPO/$LOGO_O"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
