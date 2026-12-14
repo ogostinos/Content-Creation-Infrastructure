@@ -51,5 +51,11 @@
     "من 3 لـ18"
   ],
   "tagline_render": "بي جوري... بيتي وجمهوري",
-  "tagline_note": "السطر الرسمي زي ما هو في tagline. في الرسم على الفيديو بنستخدم tagline_render لأن الخط العربي مابيدعمش علامة «…» وبتطلع مربعات. لو ركّبنا خط بيدعمها، نرجّع tagline زي ما هو."
+  "tagline_note": "السطر الرسمي زي ما هو في tagline. في الرسم على الفيديو بنستخدم tagline_render لأن الخط العربي مابيدعمش علامة «…» وبتطلع مربعات. لو ركّبنا خط بيدعمها، نرجّع tagline زي ما هو.",
+  "logos": {
+    "mark_orange": "Brand/logo.png",
+    "mark_white": "Brand/logo-white.png",
+    "wordmark_orange": "Brand/wordmark.png",
+    "wordmark_white": "Brand/wordmark-white.png"
+  }
 }
