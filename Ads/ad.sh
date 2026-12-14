@@ -33,6 +33,9 @@ print(f'BAR_H="{l["bar_height"]}"')
 print(f'W="{s[0]}"')
 print(f'H="{s[1]}"')
 print(f'URL="{b["url"]}"')
+lg = b.get("logos", {})
+print(f'WM="{lg.get("wordmark_white", "")}"')
+print(f'MK="{lg.get("mark_white", "")}"')
 PY
 )"
 
@@ -47,9 +50,20 @@ else
   SRC="[0:v]setsar=1[bg]"
 fi
 
-ffmpeg -y $INPUT -frames:v 1 \
-  -filter_complex "${SRC};[bg]drawbox=x=0:y=0:w=${W}:h=${BAR_H}:color=${ORANGE}:t=fill[bar];[bar]ass=$TMP/ad.ass[out]" \
-  -map "[out]" "$OUT"
+# اللوجو على الشريط البرتقالي: الووردمارك الأبيض، ولو مش موجود المارك الأبيض
+LOGO_FILE=""
+[ -n "$WM" ] && [ -f "$REPO/$WM" ] && LOGO_FILE="$REPO/$WM" && LOGO_H=56
+[ -z "$LOGO_FILE" ] && [ -n "$MK" ] && [ -f "$REPO/$MK" ] && LOGO_FILE="$REPO/$MK" && LOGO_H=76
+
+if [ -n "$LOGO_FILE" ]; then
+  ffmpeg -y $INPUT -i "$LOGO_FILE" -frames:v 1 \
+    -filter_complex "${SRC};[bg]drawbox=x=0:y=0:w=${W}:h=${BAR_H}:color=${ORANGE}:t=fill[bar];[1:v]scale=-1:${LOGO_H}[lg];[bar][lg]overlay=x=44:y=((${BAR_H}-${LOGO_H})/2):format=auto[withlg];[withlg]ass=$TMP/ad.ass[out]" \
+    -map "[out]" "$OUT"
+else
+  ffmpeg -y $INPUT -frames:v 1 \
+    -filter_complex "${SRC};[bg]drawbox=x=0:y=0:w=${W}:h=${BAR_H}:color=${ORANGE}:t=fill[bar];[bar]ass=$TMP/ad.ass[out]" \
+    -map "[out]" "$OUT"
+fi
 
 echo "خلص: $OUT"
 echo "افتحه وشوفه بعينك قبل النشر."
